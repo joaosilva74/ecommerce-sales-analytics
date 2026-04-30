@@ -20,9 +20,8 @@ O objetivo é responder perguntas de negócio como:
 ```
 ├── analise.ipynb               # Limpeza e transformação dos dados
 ├── dash.ipynb                  # Dashboard interativo
-├── ecommerce_sales_5000.csv    # Dataset original
-├── dados_limpos.csv            # Dataset tratado (gerado pelo analise.ipynb)
-└── README.md
+├── ecommerce_sales_5000.csv    # Dataset limpo
+├── ecommerce_sales_analytics_5000.csv #Dataset original
 ```
 
 ---
@@ -36,12 +35,12 @@ O objetivo é responder perguntas de negócio como:
 
 ---
 
-## ⚙️ Como Executar
+## ⚙️ Tutorial de Execução do Projeto
 
 **1. Clone o repositório**
 ```bash
-git clone https://github.com/seu-usuario/seu-repositorio.git
-cd seu-repositorio
+git clone https://github.com/joaosilva74/ecommerce-sales-analytics.git
+cd ecommerce-sales-analytics
 ```
 
 **2. Instale as dependências**
@@ -110,4 +109,4 @@ O dataset contém **5.000 pedidos** com as seguintes colunas após tratamento:
 
 ## 👤 Autor
 
-Feito por **João** — [LinkedIn](https://linkedin.com/in/seu-perfil) · [GitHub](https://github.com/seu-usuario)
+Feito por **João** — [LinkedIn](https://linkedin.com/in/joaoferreira49) · [GitHub](https://github.com/joaosilva74)
